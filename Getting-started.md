@@ -57,3 +57,6 @@ __.__.__.__           cpr-ridgeback # The robot’s wireless IP address.
 ```
 
 Once you believe everything is set up correctly, try running ```rostopic list```, which will verify that your machine can see the robot’s ROS master, and ```rostopic echo /mcu/status```, which will verify that the robot PC can see your machine in order to stream topics to it.
+
+# Credits
+This guide is inspired on the Clearpath Ridgeback user manual.
