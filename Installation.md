@@ -38,7 +38,7 @@ catkin_make -DCMAKE_BUILD_TYPE=Release
 
 # Checkout recent changes in the ridgeback package:
 
-Warning: this will erase any changes you have made to the original ridgeback package. Hence, save any changes made to the repo before running the commands shown below.
+**Warning**: this will erase any changes you have made to the original ridgeback package. Hence, save any changes made to the repo before running the commands shown below.
 
 ```
 cd $RIDGEBACK_WS
