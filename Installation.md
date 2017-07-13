@@ -29,6 +29,7 @@ bash
 # Clone and build the ridgeback ROS package
 
 ```
+bash
 cd $RIDGEBACK_WS/src
 https://github.com/YoshuaNava/ridgeback.git
 cd $RIDGEBACK_WS/
