@@ -9,7 +9,9 @@ solid red lights in back, and solid white in front.
 Press the PS button on the Sony Bluetooth controller to sync the controller to Ridgeback. Once the #1 LED
 on the top of the controller goes solid, you’re paired and ready to drive. 
 
-Hold the L1 trigger button. Once there, you can experiment with the teleop controls: left thumbstick to translate in X and Y, and right thumbstick to rotate on the spot.
+Hold the L1 trigger button. Once there, you can experiment with the teleop controls: 
+* Left thumbstick to translate in X and Y.
+* Right thumbstick to rotate on the spot.
 
 
 # How to connect Ridgeback to a WiFi network
