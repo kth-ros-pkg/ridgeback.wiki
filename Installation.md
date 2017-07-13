@@ -11,7 +11,7 @@ sudo apt-get install ros-kinetic-teleop-twist-joy \
 ```
 
 
-# Create the YuMi ROS Workspace
+# Create the ridgeback ROS Workspace
 Run the following commands in a terminal:
 
 ```
