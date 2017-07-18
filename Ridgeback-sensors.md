@@ -1,0 +1,1 @@
+Ridgeback has 2 Hokuyo LIDARs, one in the front and the other one in the back. 
