@@ -1,5 +1,5 @@
 ## IMPORTANT
-To successfully follow this tutorial, first set up either the Gazebo simulator, or the connection to a real Ridgeback robot. (See [real robot nodes](https://github.com/YoshuaNava/ridgeback/wiki/Ridgeback-real-robot-nodes) and [simulator nodes](https://github.com/YoshuaNava/ridgeback/wiki/Ridgeback-simulator-nodes))
+To successfully follow this tutorial, first set up either the Gazebo simulator, or a connection to a real Ridgeback robot. (See [real robot nodes](https://github.com/YoshuaNava/ridgeback/wiki/Ridgeback-real-robot-nodes) and [simulator nodes](https://github.com/YoshuaNava/ridgeback/wiki/Ridgeback-simulator-nodes))
 
 
 # Control
@@ -75,13 +75,13 @@ When rviz appears, select the Set 2D Pose tool from the toolbar, and click on th
 
 ## Making a map
 
-In this demonstration, Ridgeback generates a map using gmapping. Begin by launch the gmapping launch file on the robot:
+In this demonstration, Ridgeback generates a map using [gmapping](http://wiki.ros.org/gmapping). Begin by launching the gmapping demo launch file (preferably on the robot):
 
 ```
 roslaunch ridgeback_navigation gmapping_demo.launch
 ```
 
-And on your workstation, launch rviz with the suggested configuration:
+On your workstation, launch rviz with the suggested configuration:
 
 ```
 roslaunch ridgeback_viz view_robot.launch mode:=gmapping
