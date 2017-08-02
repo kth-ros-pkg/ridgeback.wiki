@@ -1,4 +1,4 @@
-## Important
+## IMPORTANT
 To successfully follow this tutorial, first set up either the Gazebo simulator, or the connection to a real Ridgeback robot. (See [real robot nodes](https://github.com/YoshuaNava/ridgeback/wiki/Ridgeback-real-robot-nodes) and [simulator nodes](https://github.com/YoshuaNava/ridgeback/wiki/Ridgeback-simulator-nodes))
 
 
