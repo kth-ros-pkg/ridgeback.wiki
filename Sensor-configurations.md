@@ -1,4 +1,4 @@
-Basic sensors setups are provided in this package. These can be specified using the ```ridgeback_config``` parameter when launching the simulation and real robot nodes.
+Basic sensor setups are provided in this package. These can be specified using the ```ridgeback_config``` parameter when launching the simulation and real robot nodes.
 
 | Config        | Description               |
 | ------------- | ------------------------- |
