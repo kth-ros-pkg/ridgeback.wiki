@@ -8,4 +8,4 @@ Basic sensors setups are provided in this package. These can be specified using 
 | dual_hokuyo_lasers | Includes IMU, front and rear facing Hokuyo LIDARs      |
 
 
-The robot that we have at **KTH** comes with two 
+The robot that we have at **KTH** comes with two Hokuyo lasers. Hence, the configurations that can be used with it are ```base``` and ```dual_hokuyo_lasers```
