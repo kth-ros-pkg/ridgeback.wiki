@@ -58,6 +58,7 @@ Hold the L1 trigger button. Once there, you can experiment with the teleop contr
 To get Ridgeback connected to your local wifi, you must first access the internal computer using a wired
 connection. Open the User Bay, and connect to one of the the network ports with a standard ethernet cable. Now, set your laptop’s ethernet port to a static IP such as 192.168.131.51, and connect via SSH to
 ```administrator@192.168.131.1```. The default password is ```clearpath```.
+
 Once connected via wire, execute ```connmanctl``` to enter the command line interface for Connman, from which
 you can configure Ridgeback to either join an existing network, or supply its own standalone access point. An
 example session to connect to an existing network:
