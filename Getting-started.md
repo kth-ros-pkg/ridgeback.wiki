@@ -82,7 +82,7 @@ robot_upstart package, which is configured to set the ```ROS_HOSTNAME``` environ
 PC’s hostname.
 
 If your network resolves hostnames properly, connecting should be a matter of executing the following two
-lines in your desktop (or sourcing a script containing these lines):
+lines in your desktop, or pasting them in the ```~/.bashrc``` file of your PC and of Ridgeback:
 
 ```
 export ROS_MASTER_URI=http://cpr-ridgeback:11311           # Your robot’s hostname
