@@ -6,7 +6,7 @@ To successfully follow this tutorial, first set up either the Gazebo simulator, 
 There are **three quick ways to send your Ridgeback control commands**:
 
 1. Using the provided PS4 gamepad. See [How to drive Ridgeback with the provided PS4 Controller](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started#how-to-drive-ridgeback-with-the-provided-ps4-controller).
-2. Using the rviz instance after running ```roslaunch ridgeback_viz view_robot.launch```. If you select the Interact option in the top toolbar, an interactive marker will appear around the Ridgeback and can be used to control speed.
+2. Using the rviz instance after running ```roslaunch ridgeback_viz view_robot.launch```. If you select the Interact option in the top toolbar, an interactive marker will appear around the Ridgeback, which can be used to control its speed.
 3. The [rqt_robot_steering plugin](http://wiki.ros.org/rqt_robot_steering). Run the ```rqt_gui```, and select **Plugins->Robot Tools->Robot Steering** from the top menu.
 
 Ridgeback uses ```twist_mux``` to mix four separate ```geometry_msgs/Twist control``` channels into the ```/cmd_vel``` topic. These channels are (in order of decreasing priotity):
