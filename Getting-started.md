@@ -68,7 +68,9 @@ connmanctl> enable wifi
 connmanctl> scan wifi
 connmanctl> services
 connmanctl> agent on
-connmanctl> connect wifi_123456_123456789123456789_managed_psk
+connmanctl> connect <WIFI_CONN_ID>
+connmanctl> config <WIFI_CONN_ID> --ipv4 manual 192.168.125.2 255.255.255.0 192.168.125.5
+connmanctl> config <WIFI_CONN_ID> --nameservers 8.8.8.8 8.8.4.4
 ```
 
 After the connect line, connman will prompt you for your network’s ```passphrase```. Once connected, connman
