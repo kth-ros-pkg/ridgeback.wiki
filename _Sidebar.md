@@ -14,9 +14,6 @@
 
 [[Control, odometry, navigation and mapping]]
 
-# Add-ons
-[[ABB YuMi]]
-
 # Further information
 [[Documentation]]
 
