@@ -5,6 +5,8 @@
 # Setup
 [[Installation]]
 
+[[Network setup]]
+
 [[IMU calibration]]
 
 # ROS nodes
