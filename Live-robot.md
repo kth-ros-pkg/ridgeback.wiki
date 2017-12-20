@@ -1,5 +1,5 @@
 ## Network setup (IMPORTANT)
-Before going through this section make sure that the network settings of both your PC and Ridgeback have been configured as described in [Getting started](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started)
+Before going through this section make sure that the network settings of both your PC and Ridgeback have been configured as described in [Getting started](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started) and [Network setup](https://github.com/YoshuaNava/ridgeback/wiki/Network-setup)
 
 
 ## Visualization in Rviz
