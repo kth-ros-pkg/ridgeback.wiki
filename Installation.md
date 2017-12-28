@@ -7,7 +7,8 @@ sudo apt-get install ros-kinetic-teleop-twist-joy \
                      ros-kinetic-serial \
                      ros-kinetic-lms1xx \
                      ros-kinetic-interactive-marker-twist-server \
-                     ros-kinetic-robot-localization
+                     ros-kinetic-gmapping \
+                     ros-kinetic-robot-localization 
 ```
 
 
