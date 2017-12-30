@@ -1,14 +1,16 @@
 # Dependencies
 
 ```
-sudo apt-get install ros-kinetic-teleop-twist-joy \
+sudo apt-get install ros-kinetic-amcl \
+                     ros-kinetic-gmapping \
+                     ros-kinetic-interactive-marker-twist-server \
+                     ros-kinetic-lms1xx \
+                     ros-kinetic-map-server \
+                     ros-kinetic-robot-localization \
                      ros-kinetic-rosserial \
                      ros-kinetic-rosserial-server \
                      ros-kinetic-serial \
-                     ros-kinetic-lms1xx \
-                     ros-kinetic-interactive-marker-twist-server \
-                     ros-kinetic-gmapping \
-                     ros-kinetic-robot-localization 
+                     ros-kinetic-teleop-twist-joy
 ```
 
 
