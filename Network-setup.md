@@ -17,7 +17,7 @@ The default password is **clearpath**.
 ## How to connect Ridgeback to a WiFi network
 
 To get Ridgeback connected to your local wifi, you must first [access the internal computer using a wired
-connection](https://github.com/YoshuaNava/ridgeback/wiki/Network-setup/_edit#how-to-ssh-ridgeback-via-an-ethernet-cable).
+connection](https://github.com/kth-ros-pkg/ridgeback/wiki/Network-setup/_edit#how-to-ssh-ridgeback-via-an-ethernet-cable).
 
 Once connected via wire, execute ```connmanctl``` to enter the command line interface for Connman, from which
 you can configure Ridgeback to either join an existing network, or supply its own standalone access point. An
@@ -64,7 +64,7 @@ Once you believe everything is set up correctly, try running ```rostopic list```
 
 ## Time synchronization
 
-Last but not least, we recommend that you synchronize the clocks of your Ridgeback and the rest of the computers that will use it as a ROS master. In order to do this, follow the steps outlined in [Ridgeback_yumi - Time synchronization](https://github.com/YoshuaNava/ridgeback_yumi/wiki/WiFi-network#time-synchronization)
+Last but not least, we recommend that you synchronize the clocks of your Ridgeback and the rest of the computers that will use it as a ROS master. In order to do this, follow the steps outlined in [Ridgeback_yumi - Time synchronization](https://github.com/kth-ros-pkg/ridgeback_yumi/wiki/WiFi-network#time-synchronization)
 
 ## Credits
-This guide is based on the instructions present in the [Clearpath Ridgeback user manual](https://github.com/YoshuaNava/rplfloor7_manuals.git).
+This guide is based on the instructions present in the [Clearpath Ridgeback user manual](https://github.com/kth-ros-pkg/rplfloor7_manuals.git).
