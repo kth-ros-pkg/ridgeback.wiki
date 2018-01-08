@@ -1,12 +1,12 @@
 # Index
 
-* [Physical Buttons](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started#physical-buttons)
-* [How to turn Ridgeback ON/OFF](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started#how-to-turn-ridgeback-onoff)
-* [Body Lights](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started#body-lights)
-* [How to drive Ridgeback with the provided PS4 Controller](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started#how-to-drive-ridgeback-with-the-provided-ps4-controller)
-* [How to connect Ridgeback to a WiFi network](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started#how-to-connect-ridgeback-to-a-wifi-network)
-* [Remote ROS Connectivity](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started#remote-ros-connectivity)
-* [Credits](https://github.com/YoshuaNava/ridgeback/wiki/Getting-started#credits)
+* [Physical Buttons](https://github.com/kth-ros-pkg/ridgeback/wiki/Getting-started#physical-buttons)
+* [How to turn Ridgeback ON/OFF](https://github.com/kth-ros-pkg/ridgeback/wiki/Getting-started#how-to-turn-ridgeback-onoff)
+* [Body Lights](https://github.com/kth-ros-pkg/ridgeback/wiki/Getting-started#body-lights)
+* [How to drive Ridgeback with the provided PS4 Controller](https://github.com/kth-ros-pkg/ridgeback/wiki/Getting-started#how-to-drive-ridgeback-with-the-provided-ps4-controller)
+* [How to connect Ridgeback to a WiFi network](https://github.com/kth-ros-pkg/ridgeback/wiki/Getting-started#how-to-connect-ridgeback-to-a-wifi-network)
+* [Remote ROS Connectivity](https://github.com/kth-ros-pkg/ridgeback/wiki/Getting-started#remote-ros-connectivity)
+* [Credits](https://github.com/kth-ros-pkg/ridgeback/wiki/Getting-started#credits)
 
 ## Physical Buttons
 There are four push buttons located on the back of the Ridgeback: The two red mushroom stop buttons, the
@@ -54,4 +54,4 @@ Hold the L1 trigger button. Once there, you can experiment with the teleop contr
 
 
 ## Credits
-This guide is based on the instructions present in the [Clearpath Ridgeback user manual](https://github.com/YoshuaNava/rplfloor7_manuals.git).
+This guide is based on the instructions present in the [Clearpath Ridgeback user manual](https://github.com/kth-ros-pkg/rplfloor7_manuals.git).
