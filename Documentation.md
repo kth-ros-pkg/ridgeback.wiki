@@ -1,9 +1,9 @@
 # Manuals
 * Clearpath Ridgeback
-  * [Brochure](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/Clearpath%20Ridgeback/Ridgeback_Brochure_2016.pdf)
-  * [User manual](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/Clearpath%20Ridgeback/Ridgeback_UserManual_2016.pdf)
-  * [Datasheet](https://github.com/YoshuaNava/rplfloor7_manuals/blob/master/Clearpath%20Ridgeback/Ridgeback_DataSheet_2016.pdf)
-  * [Diagram](https://raw.githubusercontent.com/YoshuaNava/rplfloor7_manuals/master/Clearpath%20Ridgeback/1432670910804712.png)
+  * [Brochure](https://github.com/kth-ros-pkg/rplfloor7_manuals/blob/master/Clearpath%20Ridgeback/Ridgeback_Brochure_2016.pdf)
+  * [User manual](https://github.com/kth-ros-pkg/rplfloor7_manuals/blob/master/Clearpath%20Ridgeback/Ridgeback_UserManual_2016.pdf)
+  * [Datasheet](https://github.com/kth-ros-pkg/rplfloor7_manuals/blob/master/Clearpath%20Ridgeback/Ridgeback_DataSheet_2016.pdf)
+  * [Diagram](https://raw.githubusercontent.com/kth-ros-pkg/rplfloor7_manuals/master/Clearpath%20Ridgeback/1432670910804712.png)
 
 
 # Other people work with Ridgeback
