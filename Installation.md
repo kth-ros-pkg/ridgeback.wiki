@@ -34,7 +34,7 @@ bash
 ```
 bash
 cd $RIDGEBACK_WS/src
-git clone https://github.com/YoshuaNava/ridgeback.git
+git clone https://github.com/kth-ros-pkg/ridgeback.git
 cd $RIDGEBACK_WS/
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
@@ -49,7 +49,7 @@ cd $RIDGEBACK_WS
 rm -rf build/ devel/
 cd src/
 rm -rf ridgeback
-git clone https://github.com/YoshuaNava/ridgeback.git
+git clone https://github.com/kth-ros-pkg/ridgeback.git
 cd $RIDGEBACK_WS
 catkin_make -DCMAKE_BUILD_TYPE=Release
 ```
