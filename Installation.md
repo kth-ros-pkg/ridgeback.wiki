@@ -6,6 +6,7 @@ sudo apt-get install ros-$ROS_DISTRO-amcl \
                      ros-$ROS_DISTRO-interactive-marker-twist-server \
                      ros-$ROS_DISTRO-lms1xx \
                      ros-$ROS_DISTRO-map-server \
+                     ros-$ROS_DISTRO-puma-motor-driver \
                      ros-$ROS_DISTRO-robot-localization \
                      ros-$ROS_DISTRO-rosserial \
                      ros-$ROS_DISTRO-rosserial-server \
